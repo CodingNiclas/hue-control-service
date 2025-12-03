@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: HueController
+
+server:
+  port: 8081
